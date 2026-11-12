@@ -10,8 +10,12 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - run: yes | sdkmanager --licenses > /dev/null || true
-      - run: sdkmanager "platforms;android-36" "ndk;29.0.13113456"
+      - name: Install SDK components
+        run: |
+          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          ls "$SDKM"
+          yes | "$SDKM" --licenses > /dev/null || true
+          "$SDKM" "platforms;android-36" "ndk;29.0.13113456"
       - uses: gradle/actions/setup-gradle@v4
       - run: chmod +x gradlew && ./gradlew --no-daemon assembleDebug
         working-directory: src/NotallyXX
