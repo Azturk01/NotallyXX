@@ -13,9 +13,16 @@ jobs:
       - name: Install SDK components
         run: |
           SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
-          ls "$SDKM"
           yes | "$SDKM" --licenses > /dev/null || true
-          "$SDKM" "platforms;android-36" "ndk;29.0.13113456"
+          for attempt in 1 2 3; do
+            if "$SDKM" "platforms;android-36" "ndk;29.0.13113456"; then
+              exit 0
+            fi
+            echo "SDK install attempt $attempt failed, cleaning up and retrying..."
+            rm -rf "$ANDROID_HOME/ndk/29.0.13113456"
+            sleep 15
+          done
+          exit 1
       - uses: gradle/actions/setup-gradle@v4
       - run: chmod +x gradlew && ./gradlew --no-daemon assembleDebug
         working-directory: src/NotallyXX
