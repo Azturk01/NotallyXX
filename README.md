@@ -3,11 +3,13 @@
 
 If you find this project useful, consider supporting its development. Every contribution is appreciated!
 
-[![Donate with Bitcoin](https://img.shields.io/badge/Donate_with-Bitcoin-orange?style=for-the-badge&logo=bitcoin&logoColor=white)](bitcoin:bc1qjhxnfppjkfg0gfvnjl996r2l0g3upd24fhehmc)
+**Donate with Bitcoin (BTC)**
+
+![Bitcoin QR Code](https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=bitcoin%3Abc1qjhxnfppjkfg0gfvnjl996r2l0g3upd24fhehmc)
 
 **Bitcoin address:**
 
 `bc1qjhxnfppjkfg0gfvnjl996r2l0g3upd24fhehmc`
 
-Thank you for your su
-pport!
+Thank you for your s
+upport!
