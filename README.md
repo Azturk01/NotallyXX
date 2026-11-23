@@ -11,5 +11,4 @@ If you find this project useful, consider supporting its development. Every cont
 
 `bc1qjhxnfppjkfg0gfvnjl996r2l0g3upd24fhehmc`
 
-Thank you for your s
-upport!
+Thanks for your support
