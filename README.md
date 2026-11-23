@@ -1,7 +1,7 @@
 
 ## Support the project
 
-If you find this project useful, consider supporting its development. Every contribution is appreciated!
+If you find this useful, consider supporting its development. Every contribution is appreciated
 
 **Donate with Bitcoin (BTC)**
 
