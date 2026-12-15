@@ -11,4 +11,4 @@ If you find this useful, consider supporting its development. Every contribution
 
 `bc1qjhxnfppjkfg0gfvnjl996r2l0g3upd24fhehmc`
 
-Thanks for your support
+Thanks
